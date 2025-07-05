@@ -1,28 +1,146 @@
-# 🦁 멋쟁이 뉴스 배달부
+<html>
+<body>
+<!--StartFragment--><h1>멋쟁이 뉴스 배달부 🦁📰</h1>
+<p><strong>KakaoTalk으로 배달하는 나만의 맞춤형 최신 뉴스 배달 서비스</strong></p>
+<hr>
+<h2>🚀 Quick Links</h2>
+<ul>
+  <li>
+    <a href="https://github.com/moonjun1/kakak/wiki/Service-Planning" target="_blank">
+      📌 서비스 기획
+    </a> - 핵심 기능, 역할분담, ERD
+  </li>
+  <li>
+    <a href="https://github.com/moonjun1/kakak/wiki/Development-Guide" target="_blank">
+      🛠 개발 가이드
+    </a> - 코드 컨벤션, API 명세, 브랜치 전략
+  </li>
+  <li>
+    <a href="https://github.com/moonjun1/kakak/wiki/Tech-Stack-Deployment" target="_blank">
+      ⚙️ 기술 스택 & 배포
+    </a> - 인프라 구성, Docker, CI/CD
+  </li>
+  <li>
+    <a href="https://github.com/moonjun1/kakak/wiki/Collaboration-Rules" target="_blank">
+      🤝 협업 룰
+    </a> - 팀 규칙, 일정 관리, 품질 기준
+  </li>
+</ul>
+<hr>
+<h2>🎯 프로젝트 개요</h2>
+<p>유저의 관심 키워드와 설정한 시간에 맞춰 <strong>맞춤형 뉴스를 KakaoTalk으로 배달</strong>하며, 국내 <strong>Hot Topic Top 10</strong>을 제공하는 뉴스 추천 서비스입니다.</p>
+<h3>핵심 서비스</h3>
+<ul>
+<li><strong>📱 맞춤형 뉴스 배달</strong>: 관심 키워드 기반 뉴스를 원하는 시간에 카카오톡으로 전송</li>
+<li><strong>🔥 Hot Topic Top 10</strong>: 어제 가장 많이 언급된 키워드와 관련 뉴스 제공</li>
+<li><strong>🤖 AI 요약</strong>: Spring AI를 활용한 뉴스 요약 서비스</li>
+</ul>
+<hr>
+<h2>🛠 주요 기술 스택</h2>
+<h3>Frontend</h3>
+<ul>
+<li><strong>React 18</strong> + <strong>TypeScript</strong></li>
+</ul>
+<h3>Backend</h3>
+<ul>
+<li><strong>Spring Boot 3.x</strong> + <strong>Spring Security</strong> (OAuth2.0)</li>
+<li><strong>Spring AI</strong> (뉴스 요약) + <strong>Spring Batch</strong> (데이터 수집)</li>
+<li><strong>JPA + MyBatis</strong> (데이터 접근)</li>
+</ul>
+<h3>Database &amp; Search</h3>
+<ul>
+<li><strong>MySQL 8.0</strong> (메인 DB) + <strong>ElasticSearch 8.x</strong> (검색 엔진)</li>
+<li><strong>Redis 7.x</strong> (캐싱) + <strong>Nori Analyzer</strong> (한국어 형태소 분석)</li>
+</ul>
+<h3>Infrastructure</h3>
+<ul>
+<li><strong>AWS</strong> (EC2, RDS, ElasticSearch Service, ElastiCache)</li>
+<li><strong>Docker</strong> + <strong>GitHub Actions</strong> (CI/CD)</li>
+</ul>
+<hr>
+<h2>📋 프로토타입</h2>
+<p><strong>🌐 배포 링크</strong>: <a href="https://merry-crepe-479d93.netlify.app/">Korean News Service MVP</a></p>
+<hr>
+<h2>🎯 프로젝트 목표</h2>
+<h3>개발 전략</h3>
+<p><strong>빠른 MVP 구현</strong> → <strong>알파 테스팅</strong> → <strong>베타 테스팅</strong> → <strong>서비스 고도화</strong></p>
+<hr>
 
-**KakaoTalk으로 배달하는 나만의 맞춤형 최신 뉴스 추천 서비스**
+<hr>
+<h2>📊 서비스 플로우</h2>
+<pre><code class="language-mermaid">graph LR
+    A[카카오 로그인] --&gt; B[키워드/시간 설정]
+    B --&gt; C[뉴스 데이터 수집]
+    C --&gt; D[ElasticSearch 검색]
+    D --&gt; E[맞춤형 뉴스 선별]
+    E --&gt; F[카카오톡 배달]
+    
+    C --&gt; G[Hot Topic 분석]
+    G --&gt; H[Top 10 키워드 제공]
+</code></pre>
+<hr>
+<h2>🔗 주요 링크</h2>
+<h3>외부 API</h3>
+<ul>
+<li><strong>Kakao Developers</strong>: <a href="https://developers.kakao.com/">카카오 개발자 문서</a></li>
+</ul>
+<hr>
+<h2>📈 최근 업데이트</h2>
+<ul>
+<li><strong>2025.07.05</strong>: 프로젝트 킥오프, Wiki 초기 구성 완료</li>
+<li><strong>2025.07.03</strong>: 팀 구성 및 역할 분담 회의 진행</li>
+<li><strong>2025.07.01</strong>: 프로젝트 기획 시작</li>
+</ul>
+<hr>
+<p><em>이 프로젝트는 지속적으로 발전하고 있습니다. 변경사항이나 제안사항이 있으시면 언제든 팀에 공유해 주세요! 🚀</em></p><!--EndFragment-->
+</body>
+</html># 멋쟁이 뉴스 배달부 🦁📰
 
----
-
-## 🚀 Quick Links
-
-- [📌 서비스 기획](https://github.com/moonjun1/kakak/wiki/Service-Planning) - 핵심 기능, 역할분담, ERD
-- [🛠 개발 가이드](https://github.com/moonjun1/kakak/wiki/Development-Guide) - 코드 컨벤션, API 명세, 브랜치 전략
-- [⚙️ 기술 스택 & 배포](https://github.com/moonjun1/kakak/wiki/Tech-Stack-Deployment) - 인프라 구성, Docker, CI/CD
-- [🤝 협업 룰](https://github.com/moonjun1/kakak/wiki/Collaboration-Rules) - 팀 규칙, 일정 관리, 품질 기준
+**KakaoTalk으로 배달하는 나만의 맞춤형 최신 뉴스 배달 서비스**
 
 ---
 
 ## 🎯 프로젝트 개요
 
-유저의 관심 키워드와 설정한 시간에 맞춰 **맞춤형 뉴스를 KakaoTalk으로 배달**하고,  
-국내 **Hot Topic Top 10** 키워드를 함께 제공하는 AI 기반 뉴스 추천 서비스입니다.
+유저의 관심 키워드와 설정한 시간에 맞춰 **맞춤형 뉴스를 KakaoTalk으로 배달**하며, 국내 **Hot Topic Top 10**을 제공하는 뉴스 추천 서비스입니다.
 
-### ✅ 핵심 기능
-
+### 핵심 서비스
 - **📱 맞춤형 뉴스 배달**: 관심 키워드 기반 뉴스를 원하는 시간에 카카오톡으로 전송
-- **🔥 Hot Topic Top 10**: 어제 가장 많이 언급된 키워드 및 관련 뉴스 제공
-- **🤖 AI 요약**: Spring AI 기반 5문장 뉴스 요약 기능
+- **🔥 Hot Topic Top 10**: 어제 가장 많이 언급된 키워드와 관련 뉴스 제공
+- **🤖 AI 요약**: Spring AI를 활용한 뉴스 요약 서비스
+
+---
+
+## 🛠 주요 기술 스택
+
+### Frontend
+- **React 18** + **TypeScript**
+
+### Backend  
+- **Spring Boot 3.x** + **Spring Security** (OAuth2.0)
+- **Spring AI** (뉴스 요약) + **Spring Batch** (데이터 수집)
+- **JPA + MyBatis** (데이터 접근)
+
+### Database & Search
+- **MySQL 8.0** (메인 DB) + **ElasticSearch 8.x** (검색 엔진)
+- **Redis 7.x** (캐싱) + **Nori Analyzer** (한국어 형태소 분석)
+
+### Infrastructure
+- **AWS** (EC2, RDS, ElasticSearch Service, ElastiCache)
+- **Docker** + **GitHub Actions** (CI/CD)
+
+---
+
+## 📋 프로토타입
+
+**🌐 배포 링크**: [[Korean News Service MVP](https://merry-crepe-479d93.netlify.app/)](https://merry-crepe-479d93.netlify.app/)
+
+---
+
+## 🎯 프로젝트 목표
+
+### 개발 전략
+**빠른 MVP 구현** → **알파 테스팅** → **베타 테스팅** → **서비스 고도화**
 
 ---
 
@@ -30,40 +148,41 @@
 
 | 역할 | 담당자 | 주요 업무 |
 |------|--------|-----------|
-| **Frontend** | 우찬우 | React 구조 설계, 설정페이지 개발 |
-| **Backend - Auth** | 문준원 | OAuth2 로그인, 사용자 인증 |
-| **Backend - HotTopic** | 김원중 | 엘라스틱 기반 핫토픽 분석 및 키워드 API |
-| **Backend - Message** | 정다음 | 카카오톡 전송 API, 배치 관리 |
-| **Backend - Sub 요약** | 류성열 | 기사 수집, AI 요약 처리 |
-| **Project Manager** | 류성열 | 전체 기획, 서비스 흐름 정리 |
+| **Frontend Lead** | 우찬우 | React 전체 구조 설계, QA 테스트 전담 |
+| **Backend - Auth** | 문준원 | OAuth2 인증인가, 사용자 관리 API |
+| **Backend - HotTopic** | 김원중 | 핫토픽 키워드 API, ElasticSearch 집계 |  
+| **Backend - Message** | 정다음 | 카카오 메시지 전송, 배치 작업 |
+| **Project Manager** | 류성열 | 기획, 세부 기능 흐름, 키워드 정책 |
 
 ---
 
-## 🛠 주요 기술 스택
+## 📊 서비스 플로우
 
-### Frontend
-- React 18 + TypeScript
+mermaid
+graph LR
+    A[카카오 로그인] --> B[키워드/시간 설정]
+    B --> C[뉴스 데이터 수집]
+    C --> D[ElasticSearch 검색]
+    D --> E[맞춤형 뉴스 선별]
+    E --> F[카카오톡 배달]
+    
+    C --> G[Hot Topic 분석]
+    G --> H[Top 10 키워드 제공]
 
-### Backend
-- Spring Boot 3.x, Spring Security (OAuth2.0)
-- Spring AI (요약), Spring Batch (수집)
-- JPA + MyBatis
-
-### Database & Search
-- MySQL 8.0 (RDS)
-- ElasticSearch 8.x + Nori Analyzer
-- Redis 7.x (ElastiCache)
-
-### Infrastructure
-- AWS EC2 / RDS / ElasticSearch Service / ElastiCache
-- Docker + GitHub Actions (CI/CD)
 
 ---
 
-## 📋 프로토타입
+## 🔗 주요 링크
 
-**🌐 배포 링크**: [https://merry-crepe-479d93.netlify.app](https://merry-crepe-479d93.netlify.app)
+### 외부 API
+- **Kakao Developers**: [[카카오 개발자 문서](https://developers.kakao.com/)](https://developers.kakao.com/)
 
 ---
 
-#
+## 📈 최근 업데이트
+
+- **2025.07.05**: 프로젝트 킥오프, Wiki 초기 구성 완료
+- **2025.07.03**: 팀 구성 및 역할 분담 회의 진행  
+- **2025.07.01**: 프로젝트 기획 시작
+
+---
