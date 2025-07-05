@@ -49,10 +49,17 @@
   </table>
 
 <h3>2. 브랜치 전략 (Git Flow)</h3>
-  <p>
-    <strong>master</strong> (배포 브랜치) ↑ <strong>develop</strong> (개발 통합 브랜치) ↑ <strong>feature/기능명</strong> (개별 기능 개발 브랜치)
-  </p>
+<p>
+  <strong>master</strong> (배포 브랜치) ↑ <strong>develop</strong> (개발 통합 브랜치) ↑ <strong>feature/기능명</strong> (개별 기능 개발 브랜치)
+</p>
 
+<!-- Git Flow 이미지 -->
+<img src="
+![image](https://github.com/user-attachments/assets/b88700e5-42a6-4397-982c-a63c4a82f597)
+" alt="Git Flow Diagram" width="600" />
+<p style="font-size: 0.9em; color: gray;">
+  출처: <a href="https://nvie.com/posts/a-successful-git-branching-model/" target="_blank">nvie.com Git branching model</a>
+</p>
 <h3>3. 코드 컨벤션</h3>
 
 <h3>Java / Spring</h3>
