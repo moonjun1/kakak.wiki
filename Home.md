@@ -6,10 +6,10 @@ KakaoTalk으로 배달하는 나만의 맞춤형 최신 뉴스 배달 서비스
 
 ##  Quick Links
 
-- [ 서비스 기획](https://github.com/moonjun1/kakak/wiki/Service-Planning) - 핵심 기능, 역할분담, ERD
+- [ 서비스 기획](https://github.com/moonjun1/kakak/wiki/Service%E2%80%90Planning.md) - 핵심 기능, 역할분담, ERD
 - [ 개발 가이드](https://github.com/moonjun1/kakak/wiki/Development-Guide) - 코드 컨벤션, API 명세, 브랜치 전략
-- [ 기술 스택 & 배포](https://github.com/moonjun1/kakak/wiki/Tech-Stack-Deployment) - 인프라 구성, Docker, CI/CD
-- [ 협업 룰](https://github.com/moonjun1/kakak/wiki/Collaboration-Rules) - 팀 규칙, 일정 관리, 품질 기준
+- [ 기술 스택 & 배포](https://github.com/moonjun1/kakak/wiki/Tech%E2%80%90Stack%E2%80%90Deployment.md) - 인프라 구성, Docker, CI/CD
+- [ 협업 룰](https://github.com/moonjun1/kakak/wiki/Ground-Rule) - 팀 규칙, 일정 관리, 품질 기준
 
 ---
 
