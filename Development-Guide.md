@@ -47,7 +47,7 @@ src/main/java/
 
 ### 4. 환경 설정
 
-- `application-dev.yml`: 로컬 개발 환경
-- `application-prod.yml`: 프로덕션 환경
+- `application-dev.properties`: 로컬 개발 환경
+- `application-prod.properties`: 프로덕션 환경
 
 ---
