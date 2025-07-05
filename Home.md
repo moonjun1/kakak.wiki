@@ -62,13 +62,15 @@ KakaoTalk으로 배달하는 나만의 맞춤형 최신 뉴스 배달 서비스
 
 ##  팀 구성
 
-| 역할 | 담당자 | 주요 업무 |
-|------|--------|-----------|
-| Frontend Lead | 우찬우 | React 전체 구조 설계, QA 테스트 전담 |
-| Backend - Auth | 문준원 | OAuth2 인증인가, 사용자 관리 API |
-| Backend - HotTopic | 김원중 | 핫토픽 키워드 API, ElasticSearch 집계 |
-| Backend - Message | 정다음 | 카카오 메시지 전송, 배치 작업 |
-| Project Manager | 류성열 | 기획, 세부 기능 흐름, 키워드 정책 |
+| 역할               | 담당자   | 주요 업무 |
+|--------------------|----------|-----------|
+| **Planning**       | 류성열   | 세부 기능 흐름, 키워드/요약 기준, Sub 요약 기능 포함 |
+| **Backend - Sub**  | 류성열   | 더보기 & AI 요약 기능 API |
+| **Backend - Auth** | 문준원   | OAuth2 인증/인가, JWT, 캘린더 API |
+| **Backend - HotTopic** | 김원중 | 핫토픽 키워드 API 개발 |
+| **Backend - Message** | 정다음 | 카카오 전송 서비스 API |
+| **Backend - MyPage** | 우찬우 | 설정 페이지 API (저장/수정), 스케줄러 포함 |
+| **Frontend**       | 우찬우   | React 전체 구조 설계 |
 
 ---
 
