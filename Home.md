@@ -5,10 +5,26 @@
 <hr>
 <h2>🚀 Quick Links</h2>
 <ul>
- **[[서비스 기획](https://github.com/moonjun1/kakak/wiki/Home/_edit)](Service-Planning)** - 핵심 기능, 역할분담, ERD
- **[[개발 가이드](https://github.com/moonjun1/kakak/wiki/Home/_edit)](Development-Guide)** - 코드 컨벤션, API 명세, 브랜치 전략  
- **[[기술 스택 & 배포](https://github.com/moonjun1/kakak/wiki/Home/_edit)](Tech-Stack-Deployment)** - 인프라 구성, Docker, CI/CD
- **[[협업 룰](https://github.com/moonjun1/kakak/wiki/Home/_edit)](Collaboration-Rules)** - 팀 규칙, 일정 관리, 품질 기준
+  <li>
+    <a href="https://github.com/moonjun1/kakak/wiki/Service-Planning" target="_blank">
+      📌 서비스 기획
+    </a> - 핵심 기능, 역할분담, ERD
+  </li>
+  <li>
+    <a href="https://github.com/moonjun1/kakak/wiki/Development-Guide" target="_blank">
+      🛠 개발 가이드
+    </a> - 코드 컨벤션, API 명세, 브랜치 전략
+  </li>
+  <li>
+    <a href="https://github.com/moonjun1/kakak/wiki/Tech-Stack-Deployment" target="_blank">
+      ⚙️ 기술 스택 & 배포
+    </a> - 인프라 구성, Docker, CI/CD
+  </li>
+  <li>
+    <a href="https://github.com/moonjun1/kakak/wiki/Collaboration-Rules" target="_blank">
+      🤝 협업 룰
+    </a> - 팀 규칙, 일정 관리, 품질 기준
+  </li>
 </ul>
 <hr>
 <h2>🎯 프로젝트 개요</h2>
