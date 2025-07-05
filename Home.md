@@ -5,11 +5,11 @@
 <hr>
 <h2>🚀 Quick Links</h2>
 <ul>
-## 🚀 Quick Links
 - **[[서비스 기획](https://github.com/moonjun1/kakak/wiki/Home/_edit)](Service-Planning)** - 핵심 기능, 역할분담, ERD
 - **[[개발 가이드](https://github.com/moonjun1/kakak/wiki/Home/_edit)](Development-Guide)** - 코드 컨벤션, API 명세, 브랜치 전략  
 - **[[기술 스택 & 배포](https://github.com/moonjun1/kakak/wiki/Home/_edit)](Tech-Stack-Deployment)** - 인프라 구성, Docker, CI/CD
-- **[[협업 룰](https://github.com/moonjun1/kakak/wiki/Home/_edit)](Collaboration-Rules)** - 팀 규칙, 일정 관리, 품질 기준</ul>
+- **[[협업 룰](https://github.com/moonjun1/kakak/wiki/Home/_edit)](Collaboration-Rules)** - 팀 규칙, 일정 관리, 품질 기준
+</ul>
 <hr>
 <h2>🎯 프로젝트 개요</h2>
 <p>유저의 관심 키워드와 설정한 시간에 맞춰 <strong>맞춤형 뉴스를 KakaoTalk으로 배달</strong>하며, 국내 <strong>Hot Topic Top 10</strong>을 제공하는 뉴스 추천 서비스입니다.</p>
