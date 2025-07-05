@@ -62,15 +62,13 @@ KakaoTalk으로 배달하는 나만의 맞춤형 최신 뉴스 배달 서비스
 
 ##  팀 구성
 
-| 역할               | 담당자   | 주요 업무 |
-|--------------------|----------|-----------|
-| **Planning**       | 류성열   | 세부 기능 흐름, 키워드/요약 기준, Sub 요약 기능 포함 |
-| **Backend - Sub**  | 류성열   | 더보기 & AI 요약 기능 API |
-| **Backend - Auth** | 문준원   | OAuth2 인증/인가, JWT, 캘린더 API |
-| **Backend - HotTopic** | 김원중 | 핫토픽 키워드 API 개발 |
-| **Backend - Message** | 정다음 | 카카오 전송 서비스 API |
-| **Backend - MyPage** | 우찬우 | 설정 페이지 API (저장/수정), 스케줄러 포함 |
-| **Frontend**       | 우찬우   | React 전체 구조 설계 |
+| 역할              | 담당자   | 주요 업무                                  | 세부 기능 |
+|-------------------|----------|--------------------------------------------|-----------|
+| Frontend Lead     | 우찬우   | React 전체 구조 설계, QA 테스트 전담        | - 사용자 설정 페이지<br>- Hot Topic 조회 페이지<br>- 마이페이지<br>- 전체 UI/UX 일관성 |
+| Backend - Auth    | 문준원   | OAuth2 인증인가, 사용자 관리 API            | - 카카오 소셜 로그인<br>- JWT 토큰 관리<br>- 사용자 설정 CRUD<br>- 권한 관리 |
+| Backend - HotTopic | 김원중  | 핫토픽 키워드 API, ElasticSearch 집계       | - ElasticSearch 클러스터 구성<br>- Nori 분석기 설정<br>- 키워드 집계 API<br>- 뉴스 검색 API |
+| Backend - Message | 정다음   | 카카오 메시지 전송, 배치 작업               | - KakaoTalk API 연동<br>- Spring Batch 작업<br>- 뉴스 데이터 수집<br>- 스케줄러 관리 |
+| Project Manager   | 류성열   | 기획, 세부 기능 흐름, 키워드 정책           | - 전체 기획 및 요구사항 정의<br>- 키워드 필터링 정책<br>- 사용자 경험 설계<br>- 프로젝트 일정 관리 |
 
 ---
 
