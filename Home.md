@@ -91,3 +91,11 @@ graph LR
 ### 외부 API
 - **Kakao Developers**: [[카카오 개발자 문서](https://developers.kakao.com/)](https://developers.kakao.com/)
 ---
+
+## 📈 최근 업데이트
+
+- **2025.07.05**: 프로젝트 킥오프, Wiki 초기 구성 완료
+- **2025.07.03**: 팀 구성 및 역할 분담 회의 진행  
+- **2025.07.01**: 프로젝트 기획 시작
+
+---
