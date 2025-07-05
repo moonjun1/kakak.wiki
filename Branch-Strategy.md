@@ -48,44 +48,15 @@ hotfix/버그명
 
 ### 1. Feature 개발 플로우
 
-dev 브랜치에서 feature 브랜치 생성
-git checkout dev
-git pull origin dev
-git checkout -b feature/23-kakao-login
-기능 개발 및 커밋
-git add .
-git commit -m "feat: 카카오 로그인 API 구현 (#23)"
-원격 저장소에 푸시
-git push origin feature/23-kakao-login
-Pull Request 생성 (feature → dev)
-코드 리뷰 및 승인 후 병합
-브랜치 삭제
-git branch -d feature/23-kakao-login
-
-
-### 2. Hotfix 플로우
-
-main 브랜치에서 hotfix 브랜치 생성
-git checkout main
-git pull origin main
-git checkout -b hotfix/login-error
-버그 수정 및 커밋
-git add .
-git commit -m "fix: 로그인 에러 수정"
-원격 저장소에 푸시
-git push origin hotfix/login-error
-Pull Request 생성 (hotfix → main, hotfix → dev)
-병합 후 브랜치 삭제
-
-
-### 3. 릴리즈 플로우
-
-dev → main 병합
-main 브랜치에서 릴리즈 태그 생성
-git tag -a v1.0.0 -m "Release version 1.0.0"
-git push origin v1.0.0
-프로덕션 배포
-
+- dev 브랜치에서 feature 브랜치 생성
+- git checkout dev 
+- git pull origin dev
+- git checkout -b feature/23-kakao-login 기능 개발 및 커밋
+- git add .
+- git commit -m "feat: 카카오 로그인 API 구현 (#23)"
+- git push origin feature/23-kakao-login (원격 저장소에 푸시)
+- Pull Request 생성 (feature → dev) (코드 리뷰 및 승인 후 병합)
+- git branch -d feature/23-kakao-login (브랜치 삭제)
 
 ---
 
