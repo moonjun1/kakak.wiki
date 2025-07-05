@@ -68,8 +68,8 @@
 
 ### 기본 컬럼
 * **ID**: `Id` (Primary Key)
-* **생성일**: `CreatedAt`
-* **수정일**: `UpdatedAt`
+* **생성일**: `created_at`
+* **수정일**: `updated_at`
 * **활성화**: `IsActive`
 
 ---
