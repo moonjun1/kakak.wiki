@@ -46,9 +46,9 @@
 
 ---
 
-## 📋 프로토타입
+##  프로토타입
 
-** 배포 링크**: [[Korean News Service MVP](https://merry-crepe-479d93.netlify.app/)](https://merry-crepe-479d93.netlify.app/)
+** 배포 링크**: [Korean News Service MVP](https://merry-crepe-479d93.netlify.app/)](https://merry-crepe-479d93.netlify.app/)
 
 ---
 
