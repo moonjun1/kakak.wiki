@@ -4,16 +4,16 @@
 
 ---
 
-## 🚀 Quick Links
+##  Quick Links
 
-- [📌 서비스 기획](https://github.com/moonjun1/kakak/wiki/Service-Planning) - 핵심 기능, 역할분담, ERD
-- [🛠 개발 가이드](https://github.com/moonjun1/kakak/wiki/Development-Guide) - 코드 컨벤션, API 명세, 브랜치 전략
-- [⚙️ 기술 스택 & 배포](https://github.com/moonjun1/kakak/wiki/Tech-Stack-Deployment) - 인프라 구성, Docker, CI/CD
-- [🤝 협업 룰](https://github.com/moonjun1/kakak/wiki/Collaboration-Rules) - 팀 규칙, 일정 관리, 품질 기준
+- [ 서비스 기획](https://github.com/moonjun1/kakak/wiki/Service-Planning) - 핵심 기능, 역할분담, ERD
+- [ 개발 가이드](https://github.com/moonjun1/kakak/wiki/Development-Guide) - 코드 컨벤션, API 명세, 브랜치 전략
+- [ 기술 스택 & 배포](https://github.com/moonjun1/kakak/wiki/Tech-Stack-Deployment) - 인프라 구성, Docker, CI/CD
+- [ 협업 룰](https://github.com/moonjun1/kakak/wiki/Collaboration-Rules) - 팀 규칙, 일정 관리, 품질 기준
 
 ---
 
-## 🎯 프로젝트 개요
+## 프로젝트 개요
 
 유저의 관심 키워드와 설정한 시간에 맞춰 **맞춤형 뉴스를 KakaoTalk으로 배달**하며,  
 국내 **Hot Topic Top 10**을 제공하는 뉴스 추천 서비스입니다.
@@ -26,7 +26,7 @@
 
 ---
 
-## 🛠 주요 기술 스택
+##  주요 기술 스택
 
 ### Frontend
 - **React 18** + **TypeScript**
@@ -52,7 +52,7 @@
 
 ---
 
-## 🎯 프로젝트 목표
+##  프로젝트 목표
 
 ### 개발 전략
 
@@ -60,7 +60,7 @@
 
 ---
 
-## 👥 팀 구성
+##  팀 구성
 
 | 역할 | 담당자 | 주요 업무 |
 |------|--------|-----------|
@@ -72,7 +72,7 @@
 
 ---
 
-## 📊 서비스 플로우
+##  서비스 플로우
 
 ```mermaid
 graph LR
@@ -86,13 +86,13 @@ graph LR
     G --> H[Top 10 키워드 제공]
 ```
 ---
-## 🔗 주요 링크
+## 주요 링크
 
 ### 외부 API
 - **Kakao Developers**: [[카카오 개발자 문서](https://developers.kakao.com/)](https://developers.kakao.com/)
 ---
 
-## 📈 최근 업데이트
+## 최근 업데이트
 
 - **2025.07.05**: 프로젝트 킥오프, Wiki 초기 구성 완료
 - **2025.07.03**: 팀 구성 및 역할 분담 회의 진행  
