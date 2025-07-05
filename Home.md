@@ -20,9 +20,9 @@
 
 ### 핵심 서비스
 
-- **📱 맞춤형 뉴스 배달**: 관심 키워드 기반 뉴스를 원하는 시간에 카카오톡으로 전송
-- **🔥 Hot Topic Top 10**: 어제 가장 많이 언급된 키워드와 관련 뉴스 제공
-- **🤖 AI 요약**: Spring AI를 활용한 뉴스 요약 서비스
+- ** 맞춤형 뉴스 배달**: 관심 키워드 기반 뉴스를 원하는 시간에 카카오톡으로 전송
+- ** Hot Topic Top 10**: 어제 가장 많이 언급된 키워드와 관련 뉴스 제공
+- ** AI 요약**: Spring AI를 활용한 뉴스 요약 서비스
 
 ---
 
@@ -48,7 +48,7 @@
 
 ## 📋 프로토타입
 
-**🌐 배포 링크**: [[Korean News Service MVP](https://merry-crepe-479d93.netlify.app/)](https://merry-crepe-479d93.netlify.app/)
+** 배포 링크**: [[Korean News Service MVP](https://merry-crepe-479d93.netlify.app/)](https://merry-crepe-479d93.netlify.app/)
 
 ---
 
