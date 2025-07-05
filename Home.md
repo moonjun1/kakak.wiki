@@ -84,3 +84,10 @@ graph LR
 
     C --> G[Hot Topic 분석]
     G --> H[Top 10 키워드 제공]
+
+---
+## 🔗 주요 링크
+
+### 외부 API
+- **Kakao Developers**: [[카카오 개발자 문서](https://developers.kakao.com/)](https://developers.kakao.com/)
+---
