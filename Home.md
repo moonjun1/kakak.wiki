@@ -48,7 +48,7 @@ KakaoTalk으로 배달하는 나만의 맞춤형 최신 뉴스 배달 서비스
 
 ##  프로토타입
 
- 배포 링크 : [[Korean News Service MVP]]
+ 배포 링크 : [Korean News Service MVP](https://merry-crepe-479d93.netlify.app/)
 
 ---
 
