@@ -86,7 +86,7 @@ KakaoTalk으로 배달하는 나만의 맞춤형 최신 뉴스 배달 서비스
 
 ## 최근 업데이트
 
-- 2025.07.05 : 프로젝트 킥오프, Wiki 초기 구성 완료
+- 2025.07.05 :
   - 🔹 초기 프로젝트 생성 및 GitHub 업로드
   - 🔹 `application.properties` 프로필(dev/prod) 분리
   - 🔹 예외 처리 시스템 구축 (GlobalExceptionHandler 등)
