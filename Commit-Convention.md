@@ -1,67 +1,234 @@
-## Commit Convention
+#  Commit Convention (Gitmoji 기반)
 
-### Commit Message
-* `feat`: 기능 추가 및 수정
-* `design`: 레이아웃 추가 및 수정
-* `fix`: 버그 수정
-* `test`: 테스트 코드 추가 및 수정
-* `setting`: 환경 설정
-* `docs`: 문서 추가 및 수정
-* `refactor`: 코드 리팩토링
-* `style`: 주석, 프리티어 등 기능의 영향없이 코드의 모양새만 바뀌는 경우
-* `ci/cd`: CI/CD 관련 변경
-* `perform`: 성능 변화를 목적으로 코드 추가 및 수정
+##  Commit Message Types
 
-### Commit Title
-`커밋 타입: 커밋 메세지 제목 (#이슈번호)`
+###  기본 커밋 타입
 
-- 좋은 예시) feat : 깃허브 로그인 버튼 컴포넌트 구현 (#13)
-- 나쁜 예시) feat: 로그인 구현
+**✨ feat** - 새로운 기능 추가 및 수정 *(기존: `feat`)*
+```bash
+✨ feat: 카카오 OAuth2.0 로그인 기능 구현 (#15)
+```
 
+**💄 design** - UI/스타일 파일 추가 및 수정, 레이아웃 변경 *(기존: `design`)*
+```bash
+💄 design: 메인 페이지 뉴스 카드 반응형 디자인 적용 (#18)
+```
 
-* `커밋 타입` : 소문자 영단어로 작성
-* `커밋 메세지 제목` : 명령형으로 작성, 마침표로 끝나지 않음
-* `이슈번호` : 커밋과 관련된 이슈 번호 작성
+**🐛 fix** - 버그 수정 *(기존: `fix`)*
+```bash
+🐛 fix: 카카오 API 호출 시 토큰 만료 오류 수정 (#25)
+```
 
-### Commit Unit
-* 커밋 메시지를 기준으로 작성
-* 하나의 커밋에는 하나의 작업단위만 작업
-* 한 커밋이 너무 많은 파일을 수정하는 것을 지양
+**✅ test** - 테스트 코드 추가 및 수정 *(기존: `test`)*
+```bash
+✅ test: 유저 맞춤 뉴스 추천 로직 단위 테스트 추가 (#31)
+```
 
-> 가독성 높은 Commit을 기록한다.  
+**🔧 setting** - 환경 설정, 구성 파일 추가/수정 *(기존: `setting`)*
+```bash
+🔧 setting: AWS ElasticSearch 연결 설정 추가 (#12)
+```
 
-| 아이콘 | 타이틀 | 설명 | 원문 |
-| --- | --- | --- | --- |
-| ✨ | [기능 추가] | 새 기능 | Introduce new features. |
-| 💡 | [주석 추가] | 주석 추가/수정 | Add or update comments in source code. |
-| 🔥 | [코드 제거] | 코드/파일 삭제 | Remove code or files. |
-| 🔀 | [브랜치 병합] | 브랜치 합병 | Merge branches. |
-| ♻️ | [리팩토링] | 코드 리팩토링 | Refactor code. |
-| 🎨 | [구조 개선] | 코드의 구조/형태 개선 | Improve structure / format of the code. |
-| ⚡️ | [성능 향상] | 성능 개선 | Improve performance. |
-| 🐛 | [버그 수정] | 버그 수정 | Fix a bug. |
-| 🚑 | [긴급 수정] | 긴급 수정 | Critical hotfix. |
-| 📝 | [문서화] | 문서 추가/수정 | Add or update documentation. |
-| 💄 | [UI 업데이트] | UI/스타일 파일 추가/수정 | Add or update the UI and style files. |
-| 🎉 | [프로젝트 시작] | 프로젝트 시작 | Begin a project. |
-| ✅ | [테스트] | 테스트 추가/수정 | Add or update tests. |
-| 🔒 | [보안 수정] | 보안 이슈 수정 | Fix security issues. |
-| 🔖 | [릴리즈 태그] | 릴리즈/버전 태그 | Release / Version tags. |
-| 💚 | [CI 수정] | CI 빌드 수정 | Fix CI Build. |
-| 📌 | [의존성 고정] | 특정 버전 의존성 고정 | Pin dependencies to specific versions. |
-| 👷 | [CI 구성] | CI 빌드 시스템 추가/수정 | Add or update CI build system. |
-| 📈 | [분석 추가] | 분석, 추적 코드 추가/수정 | Add or update analytics or track code. |
-| ➕ | [의존성 추가] | 의존성 추가 | Add a dependency. |
-| ➖ | [의존성 제거] | 의존성 제거 | Remove a dependency. |
-| 🔧 | [구성 변경] | 구성 파일 추가/삭제 | Add or update configuration files. |
-| 🔨 | [스크립트 작업] | 개발 스크립트 추가/수정 | Add or update development scripts. |
-| 🌐 | [국제화] | 국제화/현지화 | Internationalization and localization. |
-| 💩 | [코드 개선 필요] | 똥싼 코드 | Write bad code that needs to be improved. |
-| ⏪ | [롤백] | 변경 내용 되돌리기 | Revert changes. |
-| 📦 | [패키지 작업] | 컴파일된 파일 추가/수정 | Add or update compiled files or packages. |
-| 👽 | [API 수정] | 외부 API 변화로 인한 수정 | Update code due to external API changes. |
-| 🚚 | [리소스 이동] | 리소스 이동, 이름 변경 | Move or rename resources. |
-| 📄 | [라이센스] | 라이센스 추가/수정 | Add or update license. |
-| 🗃 | [DB 변경] | 데이터베이스 관련 수정 | Perform database related changes. |
-| 🔊 | [로그 업데이트] | 로그 추가/수정 | Add or update logs. |
-| 🙈 | [.gitignore] | .gitignore 추가/수정 | Add or update a .gitignore file. |
+**📝 docs** - 문서 추가 및 수정 *(기존: `docs`)*
+```bash
+📝 docs: API 명세서 업데이트 및 배포 가이드 추가 (#7)
+```
+
+**♻️ refactor** - 코드 리팩토링 *(기존: `refactor`)*
+```bash
+♻️ refactor: 뉴스 데이터 수집 로직 모듈화 및 성능 개선 (#33)
+```
+
+**🎨 style** - 코드 구조/형태 개선, 주석, 프리티어 등 *(기존: `style`)*
+```bash
+🎨 style: 코드 포맷팅 및 주석 정리 (#21)
+```
+
+**👷 ci/cd** - CI/CD 관련 변경, 빌드 시스템 수정 *(기존: `ci/cd`)*
+```bash
+👷 ci/cd: GitHub Actions 배포 파이프라인 구축 (#41)
+```
+
+**⚡️ perform** - 성능 개선을 목적으로 한 코드 변경 *(기존: `perform`)*
+```bash
+⚡️ perform: ElasticSearch 쿼리 최적화로 검색 성능 향상 (#27)
+```
+
+### 🔧 추가 깃모지 (필요시 사용)
+
+**🎉 init** - 프로젝트 시작
+
+**🔥 remove** - 코드/파일 삭제  
+
+**🚑 hotfix** - 긴급 수정
+
+**🔒 security** - 보안 이슈 수정
+
+**📦 package** - 패키지 관련 작업
+
+**🗃 database** - 데이터베이스 관련 수정
+
+**🔀 merge** - 브랜치 병합
+
+**⏪ revert** - 변경 내용 되돌리기
+
+**🙈 gitignore** - .gitignore 추가/수정
+
+---
+
+## 📏 Commit Title 규칙
+
+### 🎯 기본 형식
+```
+깃모지 타입: 커밋 메시지 제목 (#이슈번호)
+```
+
+### ✅ 좋은 예시
+```bash
+✨ feat: 깃허브 로그인 버튼 컴포넌트 구현 (#13)
+🐛 fix: 카카오 API 호출 시 토큰 만료 오류 수정 (#25)
+💄 design: 메인 페이지 레이아웃 반응형 디자인 적용 (#18)
+📝 docs: API 문서 업데이트 및 사용법 추가 (#7)
+⚡️ perform: Redis 캐싱 적용으로 응답 속도 50% 향상 (#42)
+```
+
+### ❌ 나쁜 예시
+```bash
+feat: 로그인 구현
+fix: 버그수정
+update: 코드 수정
+✨ 로그인 기능 추가
+```
+
+---
+
+## 📝 작성 규칙
+
+### 🎨 커밋 타입
+- **깃모지와 타입을 함께 사용**: `✨ feat:`, `🐛 fix:` 형식
+- **소문자 영단어**로 작성
+- **깃모지는 해당 변경사항을 직관적으로 표현**
+
+### 📄 커밋 메시지 제목
+- **명령형으로 작성**: "구현한다", "수정한다" ❌ → "구현", "수정" ✅
+- **마침표로 끝나지 않음**
+- **한글 또는 영어 사용 가능** (팀 내 일관성 유지)
+- **구체적이고 명확하게 작성**
+
+### 🔗 이슈번호
+- **커밋과 관련된 이슈 번호를 반드시 작성**
+- **형식**: `(#이슈번호)`
+
+---
+
+## 🎯 Commit Unit (커밋 단위)
+
+### 📌 기본 원칙
+- **하나의 커밋에는 하나의 작업 단위만 포함**
+- **커밋 메시지로 변경 내용을 명확히 파악 가능해야 함**
+- **한 커밋에서 너무 많은 파일을 수정하는 것을 지양**
+
+### 💡 권장 커밋 단위
+- **기능별 단위 커밋**
+- **버그 수정 단위 커밋**
+- **문서 변경 단위 커밋**
+- **설정 변경 단위 커밋**
+
+---
+
+## 🌟 실제 사용 예시
+
+### 🚀 기능 개발
+```bash
+# 카카오 로그인 기능 구현
+✨ feat: 카카오 OAuth2.0 로그인 기능 구현 (#15)
+
+# 뉴스 추천 알고리즘 추가
+✨ feat: ElasticSearch 기반 유저 맞춤 뉴스 추천 로직 구현 (#29)
+```
+
+### 🐛 버그 수정
+```bash
+# 배치 작업 오류 수정
+🐛 fix: Spring Batch 뉴스 수집 시 중복 데이터 저장 오류 수정 (#23)
+
+# API 응답 오류 수정
+🐛 fix: 카카오톡 메시지 전송 API 타임아웃 오류 해결 (#35)
+```
+
+### 💄 UI/디자인
+```bash
+# 메인 페이지 UI 개선
+💄 design: 메인 페이지 뉴스 카드 디자인 및 반응형 레이아웃 적용 (#19)
+
+# 다크모드 테마 적용
+💄 design: 전체 사이트 다크모드 테마 옵션 추가 (#38)
+```
+
+### ⚡️ 성능 개선
+```bash
+# 검색 성능 최적화
+⚡️ perform: ElasticSearch 쿼리 최적화로 검색 성능 향상 (#27)
+
+# 캐싱 적용
+⚡️ perform: Redis 캐싱 적용으로 Hot Topic 조회 속도 80% 개선 (#44)
+```
+
+### 📝 문서화
+```bash
+# API 문서 업데이트
+📝 docs: API 명세서 업데이트 및 배포 가이드 추가 (#12)
+
+# README 업데이트
+📝 docs: 프로젝트 설치 및 실행 가이드 README 업데이트 (#8)
+```
+
+---
+
+## 🔀 브랜치별 커밋 가이드라인
+
+### 🌿 feature 브랜치
+주로 **✨ feat**, **💄 design**, **✅ test** 사용
+```bash
+feature/kakao-login: ✨ feat: 카카오 소셜 로그인 구현 (#15)
+feature/news-recommend: ✨ feat: 맞춤형 뉴스 추천 알고리즘 구현 (#29)
+```
+
+### 🔧 develop 브랜치  
+**🔀 merge** 브랜치 병합 시 사용
+```bash
+🔀 merge: feature/kakao-login 브랜치 병합 (#15)
+```
+
+### 🚑 hotfix 브랜치
+**🚑 hotfix**, **🐛 fix** 사용
+```bash
+🚑 hotfix: 프로덕션 카카오 API 인증 오류 긴급 수정 (#51)
+```
+
+### 🏷️ main 브랜치
+**🔀 merge**, **🔖 release** 사용
+```bash
+🔀 merge: develop → main 병합 (v1.0.0 릴리즈)
+🔖 release: v1.0.0 멋쟁이 뉴스 배달부 첫 번째 릴리즈
+```
+
+---
+
+## 🛠️ 팀 적용 가이드
+
+### 💻 IDE/에디터 설정 (선택사항)
+- **VS Code**: Gitmoji 확장 프로그램 설치
+- **IntelliJ**: Gitmoji 플러그인 사용
+- **터미널**: `gitmoji-cli` 도구 설치
+
+### 📋 체크리스트
+- [ ] 깃모지 + 타입 형식 준수
+- [ ] 이슈 번호 포함
+- [ ] 명령형 메시지 작성
+- [ ] 하나의 커밋 = 하나의 작업 단위
+- [ ] 구체적이고 명확한 메시지
+
+---
+
+> 🎯 **목표**: 커밋 히스토리를 통해 프로젝트의 발전 과정을 한눈에 파악할 수 있도록 하자!
